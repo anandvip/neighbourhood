@@ -1,243 +1,758 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-active-lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="A practical, calm path to resolving a rooftop renovation and neighborhood dispute between VA and VP.">
-<title>A Practical Path to Resolution | VA &amp; VP</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conflicts — Perspective, Awareness &amp; Amicable Resolution | vipulanand.in</title>
 <style>
-:root {
-  --paper: #f1f4f1;
-  --surface: #ffffff;
-  --ink: #183238;
-  --muted: #52676a;
-  --line: #cbd6d2;
-  --teal: #176b65;
-  --teal-soft: #e0eeea;
-  --amber: #8b5100;
-  --amber-soft: #f6ead4;
-  --display: "DM Serif Display", Georgia, "Hiragino Mincho ProN", "Yu Mincho", serif;
-  --body: "Manrope", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
-  --step-0: clamp(1rem, .96rem + .22vw, 1.1rem);
-  --step-1: clamp(1.18rem, 1.06rem + .55vw, 1.48rem);
-  --step-2: clamp(1.55rem, 1.28rem + 1.15vw, 2.15rem);
-  --step-3: clamp(2.35rem, 1.6rem + 3vw, 4.1rem);
-  --space: clamp(1rem, .8rem + 1vw, 1.5rem);
-  --radius: 10px;
-  --shadow: 0 2px 5px rgba(24,50,56,.04), 0 18px 42px -28px rgba(24,50,56,.25);
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font: 400 var(--step-0)/1.72 var(--body);
-  -webkit-font-smoothing: antialiased;
-}
-a { color: var(--teal); }
-a:focus-visible, button:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
-.page { width: min(100% - 2rem, 920px); margin-inline: auto; }
-.topline { height: 8px; background: linear-gradient(90deg, var(--teal) 0 72%, #a8c7bd 72% 87%, #d89b38 87%); }
-.masthead { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.15rem 0; border-bottom: 1px solid var(--line); }
-.brand { display: flex; align-items: center; gap: .75rem; color: var(--ink); font-size: .76rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
-.mark { position: relative; width: 26px; height: 24px; border-left: 2px solid var(--teal); border-bottom: 2px solid var(--teal); }
-.mark::before { content: ""; position: absolute; width: 17px; height: 17px; border-top: 2px solid var(--teal); border-right: 2px solid var(--teal); transform: rotate(-45deg); top: 2px; left: 3px; }
-.mastnote { color: var(--muted); font-size: .75rem; letter-spacing: .06em; text-align: right; }
-.hero { position: relative; padding: clamp(3.2rem, 8vw, 6.8rem) 0 3rem; }
-.hero::after { content: ""; position: absolute; right: 3%; top: 3rem; bottom: 2.6rem; width: 1px; background: repeating-linear-gradient(to bottom, var(--line) 0 5px, transparent 5px 11px); }
-.eyebrow { display: inline-flex; align-items: center; gap: .65rem; margin: 0 0 1.05rem; color: var(--teal); font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
-.eyebrow::before { content: ""; width: 27px; height: 2px; background: var(--teal); }
-h1, h2, h3, p { margin-top: 0; }
-h1 { max-width: 730px; margin-bottom: 1.2rem; font: 400 var(--step-3)/1.04 var(--display); letter-spacing: -.035em; }
-.dek { max-width: 630px; margin-bottom: 0; color: var(--muted); font-size: var(--step-1); line-height: 1.55; }
-.hero-meta { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; margin-top: 1.7rem; color: var(--muted); font-size: .78rem; font-weight: 700; }
-.hero-meta span { display: inline-flex; align-items: center; gap: .5rem; }
-.hero-meta span::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--amber); }
-.thesis { display: grid; grid-template-columns: minmax(135px, .36fr) 1fr; gap: 1.5rem; align-items: start; margin: .2rem 0 3.8rem; padding: 1.4rem 1.6rem; background: var(--ink); color: white; border-radius: var(--radius); box-shadow: var(--shadow); }
-.thesis-label { color: #b6d7ce; font-size: .7rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
-.thesis p { margin: 0; font-size: clamp(1.04rem, .97rem + .45vw, 1.25rem); line-height: 1.55; }
-.thesis strong { color: #f2c16c; font-weight: 700; }
-.section-heading { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 1.15rem; }
-.section-heading h2 { margin: 0; font: 400 var(--step-2)/1.15 var(--display); letter-spacing: -.02em; }
-.section-kicker { color: var(--teal); font-size: .7rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
-.issue-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 3.6rem; }
-.issue { position: relative; min-height: 190px; padding: 1.35rem 1.4rem 1.3rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 1px 2px rgba(24,50,56,.03); }
-.issue::before { content: ""; position: absolute; left: 0; top: 1.25rem; bottom: 1.25rem; width: 3px; background: var(--teal); }
-.issue.conduct::before { background: #d89b38; }
-.issue-label { margin-bottom: .55rem; color: var(--teal); font-size: .69rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-.conduct .issue-label { color: var(--amber); }
-.issue h3 { margin-bottom: .45rem; font-size: 1.05rem; font-weight: 800; }
-.issue p { margin: 0; color: var(--muted); font-size: .94rem; line-height: 1.62; }
-.path { position: relative; margin: 0 0 3.8rem; padding-left: 2.8rem; }
-.path::before { content: ""; position: absolute; left: 13px; top: 14px; bottom: 12px; width: 1px; background: var(--line); }
-.step { position: relative; padding: 0 0 1.8rem; }
-.step:last-child { padding-bottom: 0; }
-.step-no { position: absolute; left: -2.8rem; top: .12rem; display: grid; width: 28px; height: 28px; place-items: center; border: 1px solid #9cb8af; border-radius: 50%; background: var(--paper); color: var(--teal); font-size: .76rem; font-weight: 800; }
-.step h3 { margin-bottom: .48rem; font-size: 1.05rem; font-weight: 800; line-height: 1.4; }
-.step p { margin-bottom: .55rem; color: var(--muted); }
-.step p:last-child { margin-bottom: 0; }
-.step ul { margin: .3rem 0 0; padding-left: 1.2rem; color: var(--muted); }
-.step li { margin: .3rem 0; padding-left: .15rem; }
-.quote-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: .95rem 0 .6rem; }
-.quote { margin: 0; padding: 1rem 1.1rem 1.1rem; background: var(--teal-soft); border-radius: 8px; color: var(--ink); font-size: .95rem; line-height: 1.65; }
-.quote.vp { background: var(--amber-soft); }
-.quote-label { display: block; margin-bottom: .45rem; color: var(--teal); font-size: .67rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-.quote.vp .quote-label { color: var(--amber); }
-.agreement { margin: 1rem 0 0; padding: 1rem 1.15rem; border: 1px dashed #9cb8af; border-radius: 8px; background: #f7faf8; }
-.agreement strong { color: var(--ink); }
-.bottomline { position: relative; margin: 0 0 2rem; padding: 1.55rem 1.7rem 1.6rem; border-radius: var(--radius); background: var(--teal-soft); border: 1px solid #c1d9d1; }
-.bottomline::before { content: ""; position: absolute; top: 0; left: 1.7rem; width: 56px; height: 3px; background: var(--teal); }
-.bottomline h2 { margin-bottom: .55rem; font: 400 var(--step-1)/1.2 var(--display); }
-.bottomline p { margin: 0; color: #29494c; }
-.footer { display: flex; justify-content: space-between; gap: 1rem; padding: 1.2rem 0 1.7rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .75rem; }
-.footer p { margin: 0; }
-.print-button { border: 1px solid var(--line); border-radius: 5px; padding: .5rem .75rem; background: var(--surface); color: var(--ink); font: 700 .76rem var(--body); cursor: pointer; }
-.print-button:hover { border-color: var(--teal); color: var(--teal); }
-@media (max-width: 620px) {
-  .hero::after { right: 1%; opacity: .55; }
-  .thesis { grid-template-columns: 1fr; gap: .45rem; padding: 1.2rem; }
-  .issue-grid, .quote-grid { grid-template-columns: 1fr; }
-  .issue { min-height: 0; }
-  .section-heading { display: block; }
-  .section-kicker { display: block; margin-bottom: .35rem; }
-  .footer { align-items: flex-start; }
-}
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-@media print {
-  @page { size: A4; margin: 16mm; }
-  body { background: #fff; font-size: 10.5pt; }
-  .page { width: 100%; max-width: none; }
-  .topline { height: 4px; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
-  .masthead { padding-top: .45rem; }
-  .hero { padding: 2rem 0 1.3rem; }
-  .hero::after { display: none; }
-  .thesis, .issue, .quote, .bottomline { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
-  .thesis { margin-bottom: 1.8rem; box-shadow: none; }
-  .issue-grid { margin-bottom: 1.8rem; }
-  .path { margin-bottom: 1.8rem; }
-  .step { break-inside: avoid; }
-  .print-button { display: none; }
-  .footer { padding-bottom: 0; }
-}
+  /* Warm editorial design tokens matching vipulanand.in */
+  :root {
+    --bg: #faf7f2;
+    --card: #ffffff;
+    --ink: #2b2621;
+    --muted: #6b6259;
+    --accent: #7a5c3e;
+    --accent-soft: #f0e7db;
+    --line: #ded3c4;
+    --ok: #4a6741;
+    --ok-soft: #eef3ec;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Devanagari", "Kohinoor Devanagari", sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Generous line height for Devanagari readability */
+  html[data-active-lang="hi"] body {
+    line-height: 1.8;
+  }
+
+  main {
+    max-width: 720px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.5rem 1.25rem 3.5rem;
+  }
+
+  /* Top Bar: Breadcrumb + Language Toggle */
+  .top-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .breadcrumb {
+    font-size: 0.875rem;
+    color: var(--muted);
+  }
+
+  .breadcrumb a,
+  .eco a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .breadcrumb a:hover,
+  .eco a:hover {
+    text-decoration: underline;
+  }
+
+  /* Segmented Language Toggle */
+  .lang-toggle {
+    display: inline-flex;
+    align-items: center;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px;
+    gap: 2px;
+  }
+
+  .lang-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 0.38rem 0.9rem;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.18s ease, color 0.18s ease;
+    line-height: 1.2;
+  }
+
+  .lang-btn:hover {
+    color: var(--ink);
+  }
+
+  .lang-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .lang-btn[aria-pressed="true"] {
+    background: var(--card);
+    color: var(--accent);
+    box-shadow: 0 1px 2px rgba(43, 38, 33, 0.08);
+    font-weight: 600;
+  }
+
+  /* Typography */
+  h1, h2, h3, blockquote {
+    font-family: Georgia, "Iowan Old Style", "Noto Serif Devanagari", serif;
+    font-weight: 400;
+  }
+
+  .hero {
+    margin-bottom: 2rem;
+  }
+
+  h1 {
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    margin: 0 0 0.65rem;
+    line-height: 1.25;
+    color: var(--ink);
+  }
+
+  .subtitle {
+    font-size: 1.02rem;
+    color: var(--muted);
+    margin: 0 0 1.5rem;
+    max-width: 60ch;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    margin: 0 0 1rem;
+    color: var(--accent);
+    line-height: 1.35;
+  }
+
+  h3 {
+    font-size: 1.05rem;
+    margin: 0 0 0.45rem;
+    color: var(--ink);
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  p {
+    margin: 0 0 0.95rem;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Featured Contemplative Reflection Block */
+  .reflection-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    padding: 1.5rem 1.6rem;
+    margin-bottom: 2.25rem;
+  }
+
+  .reflection-card blockquote {
+    margin: 0;
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: var(--ink);
+  }
+
+  html[data-active-lang="hi"] .reflection-card blockquote {
+    line-height: 1.9;
+  }
+
+  .reflection-card blockquote p {
+    margin-bottom: 0.9rem;
+  }
+
+  .reflection-card blockquote p:last-child {
+    margin-bottom: 0;
+  }
+
+  .reflection-sign {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  /* Section Spacing */
+  .section {
+    margin-bottom: 2.25rem;
+  }
+
+  .section-lead {
+    font-size: 0.94rem;
+    color: var(--muted);
+    margin: -0.5rem 0 1.15rem;
+  }
+
+  /* Three Guiding Principles Grid */
+  .principles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .principle-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.2rem 1.15rem;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .principle-num {
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 0.8rem;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    margin-bottom: 0.45rem;
+  }
+
+  .principle-card p {
+    font-size: 0.9rem;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+
+  /* Interactive "Lighten the Lens" Component */
+  .lens-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.4rem;
+  }
+
+  .lens-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.85rem 1rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .lens-header h2 {
+    margin: 0;
+  }
+
+  .lens-switch {
+    display: inline-flex;
+    align-items: center;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px;
+    gap: 2px;
+  }
+
+  .lens-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 0.83rem;
+    font-weight: 500;
+    padding: 0.4rem 0.85rem;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.18s ease, color 0.18s ease;
+  }
+
+  .lens-btn:hover {
+    color: var(--ink);
+  }
+
+  .lens-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .lens-btn[data-mode="outside"][aria-pressed="true"] {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .lens-btn[data-mode="clarity"][aria-pressed="true"] {
+    background: var(--ok-soft);
+    color: var(--ok);
+    font-weight: 600;
+  }
+
+  .lens-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .lens-row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 0.5rem 1rem;
+    align-items: baseline;
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .lens-card[data-lens="clarity"] .lens-row {
+    background: var(--ok-soft);
+    border-color: #cfdccc;
+  }
+
+  .lens-label {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  .lens-card[data-lens="clarity"] .lens-label {
+    color: var(--ok);
+  }
+
+  .lens-value {
+    font-family: Georgia, "Iowan Old Style", "Noto Serif Devanagari", serif;
+    font-size: 1rem;
+    color: var(--ink);
+  }
+
+  /* Hide inactive lens text */
+  .lens-card[data-lens="outside"] .view-clarity {
+    display: none;
+  }
+
+  .lens-card[data-lens="clarity"] .view-outside {
+    display: none;
+  }
+
+  /* Documented Records Archive */
+  .archive-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .record-item {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.15rem 1.3rem;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.18s ease, background-color 0.18s ease;
+  }
+
+  .record-item:hover {
+    border-color: var(--accent);
+    background: #fcfaf6;
+  }
+
+  .record-item:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .record-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .record-title {
+    font-family: Georgia, "Iowan Old Style", "Noto Serif Devanagari", serif;
+    font-size: 1.06rem;
+    color: var(--accent);
+    font-weight: 400;
+  }
+
+  .record-item:hover .record-title {
+    text-decoration: underline;
+  }
+
+  .record-arrow {
+    font-size: 0.9rem;
+    color: var(--muted);
+    flex-shrink: 0;
+  }
+
+  .record-meta {
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+
+  /* Footer */
+  footer {
+    margin-top: 2.75rem;
+    padding-top: 1.35rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+
+  .eco {
+    margin-bottom: 0.55rem;
+  }
+
+  /* Instant CSS-driven bilingual toggle */
+  html[data-active-lang="en"] [data-lang="hi"] {
+    display: none;
+  }
+
+  html[data-active-lang="hi"] [data-lang="en"] {
+    display: none;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 640px) {
+    main {
+      padding: 1.15rem 0.95rem 2.75rem;
+    }
+    .principles-grid {
+      grid-template-columns: 1fr;
+    }
+    .reflection-card {
+      padding: 1.25rem;
+    }
+    .lens-card {
+      padding: 1.15rem;
+    }
+    .lens-row {
+      grid-template-columns: 1fr;
+      gap: 0.25rem;
+    }
+  }
+
+  /* Print stylesheet: clean white output, hide interactive toggles */
+  @media print {
+    body {
+      background: #ffffff;
+      color: #000000;
+      font-size: 11pt;
+    }
+    main {
+      max-width: 100%;
+      padding: 0;
+    }
+    .lang-toggle,
+    .lens-switch {
+      display: none !important;
+    }
+    .reflection-card,
+    .principle-card,
+    .lens-card,
+    .record-item {
+      background: #ffffff !important;
+      border-color: #cccccc !important;
+      break-inside: avoid;
+    }
+    .lens-row {
+      background: #f9f9f9 !important;
+      border-color: #cccccc !important;
+    }
+    h2, .record-title, .eco a, .breadcrumb a {
+      color: #000000 !important;
+    }
+  }
 </style>
-<script type='text/javascript' nonce='2Ixq5kyA9QmqNJEjPPNkWA==' src='https://chat.sakana.ai/MomrjHIRbqi-uH_yb7wBODK-WUddrBcNDcoNkDyJzMI2_eY4mHBPB0EjmDXDljm7qwW-aBZW5mBir6oggOSm3fg18mq_twH4vr4nniHWcovTMH9Vr0dJ_UIFxMa8GHGz-ukG7iVb0ajK7ZSFmTHNn7YACqNnfPyhbxIxKeQxlcQes9Zrk-qva_nbHQWe9lUlRTJRqmA9BZuI6njYawRk_ldE8zigPy4a3LrSCVMYkQYpmKgA5DlJMYqV-C4-Met_4aTJVoecHw8OmbbX76fa-UbT3WfrWgnC8K9H51scX7-MqfuC6ESli7oxe1EKo4U6h7VRPXanXJrDN0MFNiZAXc0OyWQyv6kSbGj4hAX8J6us-0_iQ2OBjs5fGOcQl0G-k7jtC_wt17jy1sO9bF_6KDC4Z0lCk8oKVJjjP_SLQTGpDTPbeGOcHWa_N-iHRUQH9QG9RWdELQL60xqHkq5QjdG9H4Ttviu-XLX9p7YTxndqV9oz8IufQzMiK_QurWpBzYSkH30yekvpFq3AI2NDaGX4ztGw8SOkHeu-ph3WKm-gSPLRDfJtuM6GZFf8l70XXklIcTS8xVx3Phycr-DBRExkg4Fm8Ovren00GyHlc401yIR2Fg'></script></head>
+</head>
 <body>
-<div class="topline" aria-hidden="true"></div>
-<div class="page">
-  <header>
-    <div class="masthead">
-      <div class="brand"><span class="mark" aria-hidden="true"></span><span>Neighborhood resolution</span></div>
-      <div class="mastnote">VA-751/7 &amp; VP-752/7 · Rooftop renovation</div>
-    </div>
-    <div class="hero">
-      <p class="eyebrow">A practical guide</p>
-      <h1>A calmer path<br>from conflict to agreement</h1>
-      <p class="dek">A fair, concrete approach to the debris concern, the confrontation, and the police involvement—without confusing one issue for the other.</p>
-      <div class="hero-meta"><span>Protect the property</span><span>Lower the temperature</span><span>Agree on next steps</span></div>
+<main>
+  <!-- Top Bar: Breadcrumb & Language Toggle -->
+  <header class="top-bar">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <span data-lang="en"><a href="https://vipulanand.in" target="_blank" rel="noopener noreferrer">vipulanand.in</a> &rsaquo; Conflicts</span>
+      <span data-lang="hi"><a href="https://vipulanand.in" target="_blank" rel="noopener noreferrer">vipulanand.in</a> &rsaquo; संघर्ष एवं समाधान</span>
+    </nav>
+
+    <div class="lang-toggle" role="group" aria-label="Language toggle">
+      <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">Eng</button>
+      <button type="button" class="lang-btn" data-set-lang="hi" aria-pressed="false">हिन्दी</button>
     </div>
   </header>
-  <main>
-    <aside class="thesis" aria-label="Core principle">
-      <div class="thesis-label">The key principle</div>
-      <p>Separate <strong>responsibility for debris</strong> from <strong>how the argument unfolded</strong>. VA’s shouting may have escalated matters, but it does not make nails or broken glass on VA’s roof acceptable. Don’t attribute the dumping to workers if their involvement is uncertain.</p>
-    </aside>
 
-    <section aria-labelledby="two-issues">
-      <div class="section-heading"><span class="section-kicker">Start here</span><h2>Keep the two issues distinct</h2></div>
-      <div class="issue-grid">
-        <article class="issue">
-          <p class="issue-label">Property concern</p>
-          <h3>Debris on VA’s rooftop</h3>
-          <p>Nails and broken glass create a safety and damage concern. The priority is to inspect, safely clear, and prevent further debris from reaching the roof.</p>
-        </article>
-        <article class="issue conduct">
-          <p class="issue-label">Conduct concern</p>
-          <h3>The confrontation</h3>
-          <p>VA shouted at workers and the dispute escalated. That can be acknowledged and addressed without treating it as proof that the rooftop concern was unfounded.</p>
-        </article>
+  <!-- 1. Hero & Opening Reflection -->
+  <section class="hero">
+    <h1>
+      <span data-lang="en">Conflicts &amp; Course Correction</span>
+      <span data-lang="hi">संघर्ष और दिशा-सुधार</span>
+    </h1>
+    <p class="subtitle" data-lang="en">A quiet space for recording escalated moments with clarity, humility, and an eye toward amicable resolution.</p>
+    <p class="subtitle" data-lang="hi">बढ़े हुए क्षणों को स्पष्टता, विनम्रता और सौहार्दपूर्ण समाधान की दृष्टि से दर्ज करने का एक शांत स्थान।</p>
+
+    <div class="reflection-card">
+      <blockquote data-lang="en">
+        <p>We live in a society where, in moments of low awareness, the best interest of our surroundings can be compromised. That lapse does not mean a situation must spiral out of control to cause harm, nor should it be read as intentional disrespect.</p>
+        <p>There is always a choice to pause, correct the path, and resolve the matter. Life still moves on as usual—simply with a little more awareness in our shared community existence.</p>
+      </blockquote>
+      <blockquote data-lang="hi">
+        <p>हम एक ऐसे समाज में रहते हैं जहाँ कम जागरूकता के क्षणों में हमारे आसपास के हितों से समझौता हो सकता है। इसका अर्थ यह नहीं है कि स्थिति नियंत्रण से बाहर होकर किसी को क्षति पहुँचाए, या उसे जानबूझकर किए गए अनादर के रूप में देखा जाए।</p>
+        <p>रुकने, दिशा सुधारने और स्थिति को सुलझाने का विकल्प सदैव खुला रहता है। जीवन सामान्य रूप से आगे बढ़ता रहता है—बस हमारे साझा सामुदायिक अस्तित्व में थोड़ी अधिक जागरूकता के साथ।</p>
+      </blockquote>
+      <div class="reflection-sign">
+        <span data-lang="en">— A passing thought on living together</span>
+        <span data-lang="hi">— सह-अस्तित्व पर एक शांत विचार</span>
       </div>
-    </section>
+    </div>
+  </section>
 
-    
-    <section aria-labelledby="evidence">
-      <div class="section-heading"><span class="section-kicker">Evidence</span><h2>Photos of the debris</h2></div>
-      <div class="issue-grid">
-        <article class="issue">
-          <p class="issue-label">Nails and broken glass</p>
-          <img src="images/debris-nails-glass.jpeg" alt="Nails and broken glass collected on rooftop ledge" style="width:100%; border-radius:8px; margin-top:0.5rem;">
-          <p style="margin-top:0.75rem; color:var(--muted); font-size:0.94rem;">Debris found on the rooftop surface. va[vipul Anand]collected it from his rooftop and aligned it on commomboundary wall of 752[which vp (Vipul Paruthi) ignored]</p>
-        </article>
-        <article class="issue">
-          <p class="issue-label">Adjacent surface</p>
-          <img src="images/debris-paved-surface.jpeg" alt="Paved rooftop or floor surface showing scattered debris" style="width:100%; border-radius:8px; margin-top:0.5rem;">
-          <p style="margin-top:0.75rem; color:var(--muted); font-size:0.94rem;">View of the paved area near the work zone.cleared by va [vipul Anand]</p>
-        </article>
+  <!-- 2. Three Guiding Principles -->
+  <section class="section" aria-labelledby="principles-heading">
+    <h2 id="principles-heading">
+      <span data-lang="en">Three Guiding Principles</span>
+      <span data-lang="hi">तीन मार्गदर्शक सिद्धांत</span>
+    </h2>
+
+    <div class="principles-grid">
+      <article class="principle-card">
+        <span class="principle-num">01</span>
+        <h3>
+          <span data-lang="en">Amicable Resolve First</span>
+          <span data-lang="hi">सौहार्दपूर्ण समाधान प्रथम विकल्प</span>
+        </h3>
+        <p data-lang="en">Seek calm, practical resolution as the first resort—before fleeting friction hardens into permanence.</p>
+        <p data-lang="hi">क्षणिक घर्षण के स्थायी रूप लेने से पहले ही शांत और व्यावहारिक समाधान को प्रथम विकल्प के रूप में अपनाएँ।</p>
+      </article>
+
+      <article class="principle-card">
+        <span class="principle-num">02</span>
+        <h3>
+          <span data-lang="en">Step Back from Ego</span>
+          <span data-lang="hi">अहंकार से एक कदम पीछे</span>
+        </h3>
+        <p data-lang="en">Do not let ego drive the consequences of a passing moment; address the core operational issue, not the persona.</p>
+        <p data-lang="hi">क्षणिक परिस्थिति के परिणामों को अहंकार से संचालित न होने दें; व्यक्ति के बजाय मूल व्यावहारिक विषय का समाधान करें।</p>
+      </article>
+
+      <article class="principle-card">
+        <span class="principle-num">03</span>
+        <h3>
+          <span data-lang="en">Gratitude &amp; Shared Awareness</span>
+          <span data-lang="hi">कृतज्ञता एवं साझा चेतना</span>
+        </h3>
+        <p data-lang="en">Stay grateful for the benevolence of the universe in testing moments, remembering there are powers greater than the individual being—and we are part of the same whole awareness.</p>
+        <p data-lang="hi">कठिन क्षणों में ब्रह्मांड की करुणा के प्रति कृतज्ञ रहें और स्मरण रखें कि व्यक्ति से बड़ी शक्तियाँ हैं—और हम सब उसी एक संपूर्ण चेतना का अंश हैं।</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. Interactive "Lighten the Lens" Perspective Shifter -->
+  <section class="section" aria-labelledby="lens-heading">
+    <div class="lens-card" id="lens-card" data-lens="clarity">
+      <div class="lens-header">
+        <div>
+          <h2 id="lens-heading">
+            <span data-lang="en">Lighten the Lens</span>
+            <span data-lang="hi">दृष्टिकोण को हल्का करें</span>
+          </h2>
+          <p class="section-lead" style="margin: 0.25rem 0 0;" data-lang="en">Conflicts often look heavier from the outside than they need to be.</p>
+          <p class="section-lead" style="margin: 0.25rem 0 0;" data-lang="hi">संघर्ष बाहर से प्रायः उतने जटिल दिखते हैं, जितने वे वास्तव में होते नहीं।</p>
+        </div>
+
+        <div class="lens-switch" role="group" aria-label="Perspective view toggle">
+          <button type="button" class="lens-btn" data-mode="outside" aria-pressed="false">
+            <span data-lang="en">From the Outside</span>
+            <span data-lang="hi">बाहरी दृष्टि (अहंकार)</span>
+          </button>
+          <button type="button" class="lens-btn" data-mode="clarity" aria-pressed="true">
+            <span data-lang="en">From Clarity</span>
+            <span data-lang="hi">स्पष्ट दृष्टि (जागरूकता)</span>
+          </button>
+        </div>
       </div>
-    </section>
 
-    <section aria-labelledby="practical-steps">
-      <div class="section-heading"><span class="section-kicker">A workable sequence</span><h2 id="practical-steps">What to do next</h2></div>
-      <div class="path">
-        <article class="step">
-          <span class="step-no" aria-hidden="true">1</span>
-          <h3>Keep the account factual</h3>
-          <p>Write down when the debris was found, what was found, and what VA personally saw. Keep photos and messages. Separate what is known from what is suspected; don’t guess which worker was responsible.</p>
-        </article>
-        <article class="step">
-          <span class="step-no" aria-hidden="true">2</span>
-          <h3>Ask VP to arrange immediate cleanup and prevention</h3>
-          <p>VP can coordinate with the contractor to:</p>
-          <ul>
-            <li>inspect and safely clear VA’s roof;</li>
-            <li>install suitable debris screens or covers;</li>
-            <li>clearly instruct the crew and have a supervisor oversee risky work; and</li>
-            <li>check the roof at the end of each workday.</li>
-          </ul>
-          <p>These steps address the risk without requiring either neighbour to settle every question about who caused each incident first.</p>
-        </article>
-        <article class="step">
-          <span class="step-no" aria-hidden="true">3</span>
-          <h3>Address the shouting separately</h3>
-          <p>VA can acknowledge the manner of the confrontation without accepting blame for the debris or giving up any rights.</p>
-          <div class="quote-grid">
-            <blockquote class="quote"><span class="quote-label">VA could say</span>“I regret shouting at the workers. I was worried about nails and broken glass on my roof, but I should have raised it through a direct contact instead. I’d like us to agree on a safe way to handle any future concerns.”</blockquote>
-            <blockquote class="quote vp"><span class="quote-label">VP could say</span>“I understand why debris on your roof was concerning. I’ll coordinate with the contractor on containment, supervision, and cleanup, and I’ll provide a contact for any problems.”</blockquote>
+      <div class="lens-rows" aria-live="polite">
+        <!-- Row 1: The Trigger -->
+        <div class="lens-row">
+          <div class="lens-label">
+            <span data-lang="en">The Trigger</span>
+            <span data-lang="hi">कारण</span>
           </div>
-        </article>
-        <article class="step">
-          <span class="step-no" aria-hidden="true">4</span>
-          <h3>Put the ground rules in writing</h3>
-          <p>Keep a short agreement covering:</p>
-          <ul>
-            <li>the work schedule and advance notice for work likely to create debris;</li>
-            <li>debris containment and daily cleanup;</li>
-            <li>a contractor or supervisor contact; and</li>
-            <li>how either neighbour can report a concern, with photos before and after work if useful.</li>
-          </ul>
-          <div class="agreement"><strong>Simple shared aim:</strong> prevent debris from reaching VA’s roof, use a calm contact channel, and document concerns clearly. Both neighbours can sign the written ground rules if they agree.</div>
-        </article>
-        <article class="step">
-          <span class="step-no" aria-hidden="true">5</span>
-          <h3>At the police station, stay calm and precise</h3>
-          <p>Explain the timeline and distinguish the debris issue from the argument. If the account being recorded incorrectly says workers were present when the debris landed—or otherwise mixes up events—politely ask to clarify it. Ask whether a local mediation or neighbourhood-dispute process is available.</p>
-          <p>Don’t sign anything you don’t understand or agree with. Seek local legal advice if you’re being asked to make a formal statement or the dispute could lead to a claim.</p>
-        </article>
-      </div>
-    </section>
+          <div class="lens-value">
+            <span class="view-outside" data-lang="en">Read as personal disrespect or intentional harm.</span>
+            <span class="view-clarity" data-lang="en">Seen simply as a moment of low awareness.</span>
+            <span class="view-outside" data-lang="hi">व्यक्तिगत अनादर या जानबूझकर की गई क्षति के रूप में देखा जाता है।</span>
+            <span class="view-clarity" data-lang="hi">केवल कम जागरूकता के एक क्षण के रूप में समझा जाता है।</span>
+          </div>
+        </div>
 
-    <section class="bottomline" aria-labelledby="bottom-line-title">
-      <h2 id="bottom-line-title">The goal is prevention, not forced agreement about the past</h2>
-      <p>VA need not accept responsibility for dumping, and VP need not admit facts that have not been established. The practical goal is to stop debris reaching VA’s roof, create a calm channel for concerns, and prevent the police matter from escalating further.</p>
-    </section>
-  </main>
-  <footer class="footer">
-    <p>Prepared as a discussion guide for VA and VP.</p>
-    <button class="print-button" type="button" onclick="window.print()">Print / save as PDF</button>
+        <!-- Row 2: The Response -->
+        <div class="lens-row">
+          <div class="lens-label">
+            <span data-lang="en">The Response</span>
+            <span data-lang="hi">प्रतिक्रिया</span>
+          </div>
+          <div class="lens-value">
+            <span class="view-outside" data-lang="en">Defend, react, and let ego escalate the moment.</span>
+            <span class="view-clarity" data-lang="en">Pause, correct the path, and seek amicable resolve.</span>
+            <span class="view-outside" data-lang="hi">बचाव करना, प्रतिक्रिया देना और अहंकार से स्थिति को बढ़ाना।</span>
+            <span class="view-clarity" data-lang="hi">रुकना, दिशा सुधारना और सौहार्दपूर्ण समाधान खोजना।</span>
+          </div>
+        </div>
+
+        <!-- Row 3: The Outcome -->
+        <div class="lens-row">
+          <div class="lens-label">
+            <span data-lang="en">The Outcome</span>
+            <span data-lang="hi">परिणाम</span>
+          </div>
+          <div class="lens-value">
+            <span class="view-outside" data-lang="en">Lingering weight and unnecessary strain.</span>
+            <span class="view-clarity" data-lang="en">Life moves on—wiser, calmer, and lighter.</span>
+            <span class="view-outside" data-lang="hi">मन पर अनावश्यक बोझ और दीर्घकालिक तनाव।</span>
+            <span class="view-clarity" data-lang="hi">जीवन सामान्य रूप से आगे बढ़ता है—अधिक शांत और सहज।</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Documented Records (Index) -->
+  <section class="section" aria-labelledby="records-heading">
+    <h2 id="records-heading">
+      <span data-lang="en">Documented Records</span>
+      <span data-lang="hi">अभिलेखित घटनाक्रम</span>
+    </h2>
+
+    <div class="archive-list">
+      <a class="record-item" href="rooftop-sequence-2026-12-bilingual.html">
+        <div class="record-top">
+          <span class="record-title">
+            <span data-lang="en">Rooftop Sequence — 18–19 December 2026</span>
+            <span data-lang="hi">छत घटनाक्रम — 18–19 दिसंबर 2026</span>
+          </span>
+          <span class="record-arrow" aria-hidden="true">&rarr;</span>
+        </div>
+        <div class="record-meta">
+          <span data-lang="en">Debris containment &middot; Station de-escalation &middot; Lawful reference</span>
+          <span data-lang="hi">मलबा नियंत्रण &middot; थाना स्तर पर तनाव-शमन &middot; सामान्य विधिक संदर्भ</span>
+        </div>
+      </a>
+
+      <a class="record-item" href="https://anandvip.github.io/neighbourhood/" target="_blank" rel="noopener noreferrer">
+        <div class="record-top">
+          <span class="record-title">
+            <span data-lang="en">Amicable Settlement &amp; Resolve Offering</span>
+            <span data-lang="hi">सौहार्दपूर्ण समझौता एवं समाधान प्रस्ताव</span>
+          </span>
+          <span class="record-arrow" aria-hidden="true">&#8599;</span>
+        </div>
+        <div class="record-meta">
+          <span data-lang="en">Personal-capacity offering for neighbourly social hygiene (Opens in new window)</span>
+          <span data-lang="hi">पड़ोसियों के बीच सामाजिक सौहार्द हेतु व्यक्तिगत प्रस्ताव (नई विंडो में खुलता है)</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- 5. Footer -->
+  <footer>
+    <div class="eco"><a href="https://vipulanand.in" target="_blank" rel="noopener noreferrer">vipulanand.in</a></div>
+    <p data-lang="en"><strong>Disclaimer:</strong> Personal reference only. This space records reflections and neutral sequences for self-awareness and community harmony; it does not suggest or constitute any legal or lawful action.</p>
+    <p data-lang="hi"><strong>अस्वीकरण:</strong> केवल व्यक्तिगत संदर्भ के लिए। यह स्थान आत्म-जागरूकता और सामुदायिक सद्भाव हेतु विचार एवं तटस्थ घटनाक्रम दर्ज करता है; यह किसी भी कानूनी या विधिक कार्रवाई का सुझाव नहीं देता और न ही उसका आधार है।</p>
   </footer>
-</div>
+</main>
+
+<script>
+  (function () {
+    const STORAGE_KEY = 'rooftop_seq_lang';
+    const TITLES = {
+      en: 'Conflicts — Perspective, Awareness & Amicable Resolution | vipulanand.in',
+      hi: 'संघर्ष और दिशा-सुधार — दृष्टिकोण एवं सौहार्दपूर्ण समाधान | vipulanand.in'
+    };
+
+    const htmlEl = document.documentElement;
+    const langButtons = document.querySelectorAll('.lang-btn[data-set-lang]');
+
+    /**
+     * Switches active language ('en' or 'hi'), updates ARIA states,
+     * document title, and persists preference in localStorage.
+     */
+    function setLanguage(lang) {
+      const validLang = lang === 'hi' ? 'hi' : 'en';
+      htmlEl.setAttribute('lang', validLang);
+      htmlEl.setAttribute('data-active-lang', validLang);
+      document.title = TITLES[validLang];
+
+      langButtons.forEach(function (btn) {
+        const isActive = btn.getAttribute('data-set-lang') === validLang;
+        btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      });
+
+      try {
+        window.localStorage.setItem(STORAGE_KEY, validLang);
+      } catch (err) {
+        // Ignore storage errors in restricted browsing modes
+      }
+    }
+
+    langButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        setLanguage(btn.getAttribute('data-set-lang'));
+      });
+    });
+
+    // Interactive "Lighten the Lens" perspective toggle
+    const lensCard = document.getElementById('lens-card');
+    const lensButtons = document.querySelectorAll('.lens-btn[data-mode]');
+
+    function setLens(mode) {
+      if (!lensCard) return;
+      const validMode = mode === 'outside' ? 'outside' : 'clarity';
+      lensCard.setAttribute('data-lens', validMode);
+      lensButtons.forEach(function (btn) {
+        const isActive = btn.getAttribute('data-mode') === validMode;
+        btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      });
+    }
+
+    lensButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        setLens(btn.getAttribute('data-mode'));
+      });
+    });
+
+    // Restore saved language preference if available
+    try {
+      const saved = window.localStorage.getItem(STORAGE_KEY);
+      if (saved === 'hi' || saved === 'en') {
+        setLanguage(saved);
+      }
+    } catch (err) {
+      // Default to English
+    }
+  })();
+</script>
 </body>
 </html>
