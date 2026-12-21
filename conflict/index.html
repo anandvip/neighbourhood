@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en" data-active-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rooftop Sequence — 18–19 December 2026: Incident Record, Resolution &amp; Lawful Reference</title>
+<style>
+  /* Warm editorial design tokens matching the original record */
+  :root {
+    --bg: #faf7f2;
+    --card: #fff;
+    --ink: #2b2621;
+    --muted: #6b6259;
+    --accent: #7a5c3e;
+    --accent-soft: #f0e7db;
+    --line: #ded3c4;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Devanagari", "Kohinoor Devanagari", sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Slightly more generous line height for Devanagari legibility */
+  html[data-active-lang="hi"] body {
+    line-height: 1.75;
+  }
+
+  main {
+    max-width: 760px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.5rem 1.25rem 3.5rem;
+  }
+
+  /* Top bar: Breadcrumb on left, segmented language toggle on right */
+  .top-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .breadcrumb {
+    font-size: 0.875rem;
+    color: var(--muted);
+  }
+
+  .breadcrumb a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .breadcrumb a:hover,
+  .eco a:hover {
+    text-decoration: underline;
+  }
+
+  /* Segmented language toggle pill */
+  .lang-toggle {
+    display: inline-flex;
+    align-items: center;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px;
+    gap: 2px;
+  }
+
+  .lang-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 0.38rem 0.9rem;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+    line-height: 1.2;
+  }
+
+  .lang-btn:hover {
+    color: var(--ink);
+  }
+
+  .lang-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .lang-btn[aria-pressed="true"] {
+    background: var(--card);
+    color: var(--accent);
+    box-shadow: 0 1px 2px rgba(43, 38, 33, 0.08);
+    font-weight: 600;
+  }
+
+  /* Headings */
+  h1, h2, h3 {
+    font-family: Georgia, "Iowan Old Style", "Noto Serif Devanagari", serif;
+    font-weight: 400;
+    color: var(--ink);
+  }
+
+  h1 {
+    font-size: clamp(1.55rem, 3.2vw, 2rem);
+    margin: 0 0 1.25rem;
+    line-height: 1.3;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+    margin: 0 0 1rem;
+    color: var(--accent);
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--line);
+    line-height: 1.35;
+  }
+
+  h3 {
+    font-size: 1.08rem;
+    margin: 1.35rem 0 0.5rem;
+    color: var(--ink);
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .card > h3:first-of-type {
+    margin-top: 0.25rem;
+  }
+
+  p {
+    margin: 0 0 1rem;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Intro & summary callout note */
+  .note {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 0.9rem 1.15rem;
+    margin: 0 0 1.5rem;
+    font-size: 0.95rem;
+    color: var(--ink);
+  }
+
+  /* Section cards */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.35rem;
+  }
+
+  /* Highlighted Amicable Settlement & Resolve Offering box */
+  .resolve-box {
+    margin-top: 1.25rem;
+    padding: 1.1rem 1.25rem;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+  }
+
+  /* Responsive 2-column photographic reference grid */
+  .photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1rem 0 1.4rem;
+  }
+
+  .photo-card {
+    margin: 0;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .photo-card:hover {
+    border-color: var(--accent);
+    box-shadow: 0 2px 8px rgba(43, 38, 33, 0.08);
+  }
+
+  .photo-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    cursor: zoom-in;
+    background: var(--accent-soft);
+  }
+
+  .photo-card figcaption {
+    padding: 0.65rem 0.8rem;
+    font-size: 0.84rem;
+    color: var(--muted);
+    line-height: 1.45;
+    border-top: 1px solid var(--line);
+    background: var(--card);
+    flex: 1;
+  }
+
+  /* Click-to-enlarge Lightbox Modal */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(43, 38, 33, 0.86);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+  }
+
+  .lightbox.is-open {
+    display: flex;
+  }
+
+  .lightbox-dialog {
+    position: relative;
+    max-width: 920px;
+    width: 100%;
+    max-height: 92vh;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+  }
+
+  .lightbox-close {
+    position: absolute;
+    top: 0.65rem;
+    right: 0.65rem;
+    z-index: 2;
+    appearance: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--ink);
+    font-size: 1.35rem;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+
+  .lightbox-close:hover {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+  }
+
+  .lightbox-close:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .lightbox-img {
+    display: block;
+    width: 100%;
+    max-height: 76vh;
+    object-fit: contain;
+    background: #1f1b18;
+  }
+
+  .lightbox-caption {
+    padding: 0.85rem 1.15rem;
+    font-size: 0.9rem;
+    color: var(--ink);
+    background: var(--card);
+    border-top: 1px solid var(--line);
+  }
+
+  .ext-link-wrap {
+    margin-top: 0.75rem;
+  }
+
+  .ext-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 0.9rem;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.92rem;
+    text-decoration: none;
+    transition: border-color 0.18s ease, background-color 0.18s ease;
+  }
+
+  .ext-link:hover {
+    border-color: var(--accent);
+    background: #fcfaf6;
+    text-decoration: underline;
+  }
+
+  .ext-link:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .ext-meta {
+    display: inline-block;
+    margin-left: 0.5rem;
+    font-size: 0.82rem;
+    color: var(--muted);
+    font-weight: 400;
+  }
+
+  /* Lists */
+  ul.clean-list {
+    margin: 0.5rem 0 0;
+    padding-left: 1.35rem;
+  }
+
+  ul.clean-list li {
+    margin-bottom: 0.85rem;
+  }
+
+  ul.clean-list li:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Responsive statutory table */
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 0.75rem 0 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 640px;
+    font-size: 0.92rem;
+    text-align: left;
+  }
+
+  thead th {
+    background: var(--accent-soft);
+    color: var(--ink);
+    font-weight: 600;
+    padding: 0.75rem 0.9rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+
+  tbody td {
+    padding: 0.8rem 0.9rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+
+  tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .clause-title {
+    font-weight: 600;
+    color: var(--accent);
+    display: block;
+    margin-bottom: 0.15rem;
+  }
+
+  .clause-sub {
+    font-size: 0.84rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  /* Bottom Print / Save as PDF action bar */
+  .print-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin: 1.75rem 0 0;
+  }
+
+  .print-btn {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.1rem;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--accent);
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .print-btn:hover {
+    background: var(--card);
+    border-color: var(--accent);
+    box-shadow: 0 1px 3px rgba(43, 38, 33, 0.08);
+  }
+
+  .print-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .print-btn svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  /* Footer */
+  footer {
+    margin-top: 2.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+
+  .eco {
+    margin-bottom: 0.6rem;
+    color: var(--accent);
+    letter-spacing: 0.01em;
+  }
+
+  .eco a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  /* Instant CSS-driven language switching */
+  html[data-active-lang="en"] [data-lang="hi"] {
+    display: none;
+  }
+
+  html[data-active-lang="hi"] [data-lang="en"] {
+    display: none;
+  }
+
+  /* Mobile adjustments */
+  @media (max-width: 600px) {
+    main {
+      padding: 1.1rem 0.9rem 2.5rem;
+    }
+    .card {
+      padding: 1.15rem;
+    }
+    .lang-btn {
+      padding: 0.42rem 0.85rem;
+    }
+    .photo-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Print stylesheet: clean white output, hide toggle, print active language */
+  @media print {
+    body {
+      background: #fff;
+      color: #000;
+      font-size: 11pt;
+    }
+    main {
+      max-width: 100%;
+      padding: 0;
+    }
+    .lang-toggle,
+    .print-actions,
+    .lightbox {
+      display: none !important;
+    }
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      break-inside: avoid;
+    }
+    .photo-card {
+      break-inside: avoid;
+      border: 1px solid #ccc;
+      background: #fff;
+    }
+    .photo-card img {
+      height: 185px;
+    }
+    .photo-card figcaption {
+      color: #222;
+      border-top: 1px solid #ccc;
+    }
+    main {
+      max-width: 100%;
+      padding: 0;
+    }
+    .lang-toggle,
+    .print-actions {
+      display: none !important;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #ccc;
+      box-shadow: none;
+      break-inside: avoid-page;
+      padding: 1rem;
+    }
+    .note {
+      background: #f7f7f7;
+      border-left: 3px solid #555;
+    }
+    .resolve-box {
+      background: #f7f7f7;
+      border: 1px solid #ccc;
+      border-left: 3px solid #555;
+    }
+    .ext-link {
+      color: #000;
+      border-color: #999;
+    }
+    .table-wrap {
+      overflow: visible;
+      border: 1px solid #ccc;
+    }
+    table {
+      min-width: 0;
+      font-size: 9.5pt;
+    }
+    thead th {
+      background: #f0f0f0;
+    }
+    h2, .clause-title, .eco {
+      color: #000;
+    }
+  }
+</style>
+</head>
+<body>
+<main>
+  <!-- Top Header Row: Breadcrumb + Language Toggle -->
+  <header class="top-bar">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <span data-lang="en"><a href="https://vipulanand.in" target="_blank" rel="noopener noreferrer">vipulanand.in</a> &rsaquo; Personal &rsaquo; Rooftop Sequence</span>
+      <span data-lang="hi"><a href="https://vipulanand.in" target="_blank" rel="noopener noreferrer">vipulanand.in</a> &rsaquo; व्यक्तिगत &rsaquo; छत घटनाक्रम</span>
+    </nav>
+
+    <div class="lang-toggle" role="group" aria-label="Language toggle">
+      <button type="button" class="lang-btn" id="btn-en" data-set-lang="en" aria-pressed="true">Eng</button>
+      <button type="button" class="lang-btn" id="btn-hi" data-set-lang="hi" aria-pressed="false">हिन्दी</button>
+    </div>
+  </header>
+
+  <!-- Document Title -->
+  <h1>
+    <span data-lang="en">Rooftop Sequence — 18–19 December 2026: Incident Record, Resolution &amp; Lawful Reference</span>
+    <span data-lang="hi">छत घटनाक्रम — 18–19 दिसंबर 2026: घटना अभिलेख, समाधान एवं विधिक संदर्भ</span>
+  </h1>
+
+  <!-- Intro Neutrality Note -->
+  <div class="note">
+    <p data-lang="en">Personal reference only — compiled on 21 December 2026. This document records observed events, the station resolution, and general statutory reference without attributing intent, negligence, or fault to any party or official, and without suggesting any lawful or legal action on the incident.</p>
+    <p data-lang="hi">केवल व्यक्तिगत संदर्भ के लिए — 21 दिसंबर 2026 को संकलित। यह दस्तावेज़ किसी भी पक्ष या अधिकारी पर आशय, लापरवाही या दोषारोपण किए बिना, तथा इस घटना पर किसी भी कानूनी या विधिक कार्रवाई का सुझाव दिए बिना, देखी गई घटनाओं, थाना स्तर पर हुए समाधान और सामान्य वैधानिक संदर्भ को दर्ज करता है।</p>
+  </div>
+
+  <!-- Card 1: Part I — Observed Sequence and Core Issue -->
+  <section class="card">
+    <h2>
+      <span data-lang="en">Part I — Observed Sequence and Core Issue</span>
+      <span data-lang="hi">भाग I — देखा गया घटनाक्रम एवं मुख्य कारण</span>
+    </h2>
+
+    <h3>
+      <span data-lang="en">18 December 2026 — Debris Observation</span>
+      <span data-lang="hi">18 दिसंबर 2026 — मलबे का अवलोकन</span>
+    </h3>
+    <p data-lang="en">On 18 December 2026, nails and broken glass were observed on the rooftop of property 751. Renovation work was underway at the adjoining property 752, and debris had reached the 751 rooftop. The debris was collected and placed along the shared wall.</p>
+    <p data-lang="hi">18 दिसंबर 2026 को संपत्ति 751 की छत पर कीलें और टूटा हुआ काँच देखा गया। सटी हुई संपत्ति 752 में नवीनीकरण कार्य चल रहा था, और मलबा संपत्ति 751 की छत तक आ गया था। उस मलबे को एकत्र कर साझा दीवार के किनारे रख दिया गया।</p>
+
+    <!-- Photographic Reference Grid (18 December 2026) -->
+    <div class="photo-grid" aria-label="Photographic reference of observed debris">
+      <figure class="photo-card">
+        <img
+          src="images/debris-nails-glass.jpeg"
+          alt="Observed debris — nails and broken glass collected on the 751 rooftop (18 December 2026)"
+          loading="lazy"
+          data-lightbox-img
+          data-caption-en="Observed debris — nails and broken glass collected on the 751 rooftop (18 December 2026)."
+          data-caption-hi="देखा गया मलबा — 751 की छत पर एकत्रित कीलें और टूटा हुआ कांच (18 दिसंबर 2026)।"
+          onerror="this.onerror=null;this.src='https://placehold.co/600x400/f0e7db/7a5c3e?text=debris-nails-glass.jpeg';"
+        >
+        <figcaption>
+          <span data-lang="en">Observed debris — nails and broken glass collected on the 751 rooftop (18 December 2026).</span>
+          <span data-lang="hi">देखा गया मलबा — 751 की छत पर एकत्रित कीलें और टूटा हुआ कांच (18 दिसंबर 2026)।</span>
+        </figcaption>
+      </figure>
+
+      <figure class="photo-card">
+        <img
+          src="images/debris-paved-surface.jpeg"
+          alt="Observed debris across the paved rooftop surface of 751 (18 December 2026)"
+          loading="lazy"
+          data-lightbox-img
+          data-caption-en="Observed debris across the paved rooftop surface of 751 (18 December 2026)."
+          data-caption-hi="751 की पक्की छत की सतह पर देखा गया मलबा (18 दिसंबर 2026)।"
+          onerror="this.onerror=null;this.src='https://placehold.co/600x400/f0e7db/7a5c3e?text=debris-paved-surface.jpeg';"
+        >
+        <figcaption>
+          <span data-lang="en">Observed debris across the paved rooftop surface of 751 (18 December 2026).</span>
+          <span data-lang="hi">751 की पक्की छत की सतह पर देखा गया मलबा (18 दिसंबर 2026)।</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h3>
+      <span data-lang="en">19 December 2026 — Falling Object and Verbal Exchange</span>
+      <span data-lang="hi">19 दिसंबर 2026 — वस्तु का गिरना एवं मौखिक बहस</span>
+    </h3>
+    <p data-lang="en">On 19 December 2026, during solar-installation work on the adjoining property 752, a bottle fell onto the 751 rooftop. Raised voices and strong language followed. Workers on the 752 rooftop understood the words as directed at them and responded in kind. The exchange occurred during a period that had begun as quiet time and then shifted into raised voices and cursing. No physical confrontation occurred; the episode remained strictly limited to words.</p>
+    <p data-lang="hi">19 दिसंबर 2026 को सटी हुई संपत्ति 752 में सोलर-स्थापना कार्य के दौरान एक बोतल संपत्ति 751 की छत पर गिरी। इसके बाद ऊँची आवाज़ और कठोर शब्दों का प्रयोग हुआ। संपत्ति 752 की छत पर कार्यरत श्रमिकों ने उन शब्दों को स्वयं के प्रति संबोधित समझा और उसी प्रकार उत्तर दिया। यह आदान-प्रदान ऐसे समय में हुआ जो शांत अवधि के रूप में प्रारंभ हुआ था और बाद में ऊँची आवाज़ तथा अपशब्दों में बदल गया। कोई शारीरिक टकराव नहीं हुआ; यह प्रसंग पूर्णतः शब्दों तक ही सीमित रहा।</p>
+
+    <h3>
+      <span data-lang="en">Core Cause of the Conflict</span>
+      <span data-lang="hi">विवाद का मुख्य कारण</span>
+    </h3>
+    <p data-lang="en">The verbal exchange was the immediate flashpoint, where uncontained yelling replaced a direct request regarding the debris. The underlying core issue precipitating the sequence was debris management and safety containment during adjoining renovation and solar-installation work—specifically, woodwork on windows that resulted in a lapse in preventing construction materials, broken glass, nails, and falling objects from crossing onto the neighboring rooftop. The window woodwork had been carried out by an uninstructed woodworker who was not present at the time of the 19 December conflict.</p>
+    <p data-lang="hi">मौखिक बहस तात्कालिक कारण थी, जहाँ मलबे के संबंध में सीधे अनुरोध के स्थान पर अनियंत्रित रूप से ऊँची आवाज़ का प्रयोग हुआ। इस पूरे घटनाक्रम को जन्म देने वाला मूल विषय सटी हुई संपत्ति में चल रहे नवीनीकरण एवं सोलर-स्थापना कार्य के दौरान मलबे का प्रबंधन और सुरक्षा नियंत्रण था—विशेष रूप से खिड़कियों पर किया गया लकड़ी का कार्य, जिसके परिणामस्वरूप निर्माण सामग्री, टूटे काँच, कीलों तथा गिरने वाली वस्तुओं को पड़ोसी की छत पर जाने से रोकने में चूक हुई। खिड़कियों पर लकड़ी का यह कार्य एक ऐसे बढ़ई द्वारा किया गया था जिसे इस संबंध में आवश्यक निर्देश नहीं दिए गए थे, और वह 19 दिसंबर के विवाद के समय वहाँ उपस्थित नहीं था।</p>
+  </section>
+
+  <!-- Card 4: Part IV — Continuity, Social Hygiene & Practical Containment -->
+  <section class="card">
+    <h2>
+      <span data-lang="en">Part IV — Continuity, Social Hygiene &amp; Practical Containment</span>
+      <span data-lang="hi">भाग IV — निरंतरता, सामाजिक सौहार्द एवं व्यावहारिक नियंत्रण</span>
+    </h2>
+
+    <h3>
+      <span data-lang="en">Station Discussion</span>
+      <span data-lang="hi">थाना चर्चा</span>
+    </h3>
+    <p data-lang="en">An employee associated with property 752 contacted local police, and the matter was brought to the police station. Sub-Inspector Ankit, the Haryana Police officer on duty on 19 December 2026, listened to the accounts presented. The complaint as brought forward focused on the verbal exchange. The separate operational point regarding debris management and containment during renovation was also raised during the discussion, though the verbal exchange remained the primary subject reviewed at the station.</p>
+    <p data-lang="hi">संपत्ति 752 से संबद्ध एक कर्मचारी ने स्थानीय पुलिस से संपर्क किया और मामला पुलिस थाने लाया गया। 19 दिसंबर 2026 को ड्यूटी पर तैनात हरियाणा पुलिस अधिकारी उप-निरीक्षक अंकित ने प्रस्तुत किए गए विवरण सुने। थाने में प्रस्तुत शिकायत मौखिक बहस पर केंद्रित थी। चर्चा के दौरान नवीनीकरण के समय मलबे के प्रबंधन और नियंत्रण से जुड़ा पृथक व्यावहारिक बिंदु भी उठाया गया, यद्यपि थाने में समीक्षा का मुख्य विषय मौखिक बहस ही रहा।</p>
+
+    <h3>
+      <span data-lang="en">Written Record Submitted</span>
+      <span data-lang="hi">प्रस्तुत लिखित अभिलेख</span>
+    </h3>
+    <p data-lang="en">A printed written account documenting the complete two-day sequence, along with a proposed mutual approach to future debris handling, was prepared and shared with Sub-Inspector Ankit. The purpose of submitting this written account was to ensure that both the verbal exchange and the debris-containment issue were placed on record in full context.</p>
+    <p data-lang="hi">दो दिनों के संपूर्ण घटनाक्रम तथा भविष्य में मलबे के प्रबंधन के लिए प्रस्तावित आपसी व्यवस्था का एक मुद्रित लिखित विवरण तैयार कर उप-निरीक्षक अंकित को सौंपा गया। इस लिखित विवरण को प्रस्तुत करने का उद्देश्य यह सुनिश्चित करना था कि मौखिक बहस और मलबे के नियंत्रण—दोनों ही विषय पूर्ण संदर्भ के साथ अभिलेख में दर्ज रहें।</p>
+
+    <h3>
+      <span data-lang="en">Containment and Station Resolution</span>
+      <span data-lang="hi">नियंत्रण एवं थाना स्तर पर समाधान</span>
+    </h3>
+    <p data-lang="en">On 19 December 2026, Sub-Inspector Ankit resolved the immediate matter as the Haryana Police officer on duty by letting all parties go without further action, instructing all parties to return with video evidence should any future issue arise. This disposition served as a practical containment and de-escalation measure, closing the immediate episode while establishing an objective evidentiary standard for all parties moving forward.</p>
+    <p data-lang="hi">19 दिसंबर 2026 को ड्यूटी पर तैनात हरियाणा पुलिस अधिकारी के रूप में उप-निरीक्षक अंकित ने बिना किसी आगे की कार्रवाई के सभी पक्षों को जाने देते हुए तात्कालिक मामले का समाधान किया, तथा सभी पक्षों को निर्देश दिया कि भविष्य में कोई भी समस्या उत्पन्न होने पर वीडियो साक्ष्य के साथ वापस आएँ। इस निपटारे ने व्यावहारिक नियंत्रण और तनाव कम करने के उपाय के रूप में कार्य किया, जिससे तात्कालिक प्रसंग समाप्त हुआ और आगे के लिए सभी पक्षों हेतु एक वस्तुनिष्ठ साक्ष्य मानक स्थापित हुआ।</p>
+
+    <div class="resolve-box">
+      <h3>
+        <span data-lang="en">Amicable Settlement &amp; Resolve Offering (Personal Capacity)</span>
+        <span data-lang="hi">सौहार्दपूर्ण समझौता एवं समाधान प्रस्ताव (व्यक्तिगत क्षमता में)</span>
+      </h3>
+      <p data-lang="en">To maintain social hygiene among neighbours, Vipul Anand, resident of 751/7, suggested a relevant resolution in a personal capacity. This amicable settlement and resolve offering was shared for mediation through Sub-Inspector Ankit to be brought to the resident of property 752.</p>
+      <p data-lang="hi">पड़ोसियों के बीच सामाजिक सौहार्द और स्वच्छता (सोशल हाइजीन) बनाए रखने के उद्देश्य से 751/7 के निवासी विपुल आनंद द्वारा व्यक्तिगत क्षमता में एक उपयुक्त समाधान का सुझाव दिया गया। यह सौहार्दपूर्ण समझौता और समाधान प्रस्ताव उप-निरीक्षक अंकित के माध्यम से मध्यस्थता हेतु साझा किया गया, ताकि इसे संपत्ति 752 के निवासी के समक्ष रखा जा सके।</p>
+      <div class="ext-link-wrap" data-lang="en">
+        <a class="ext-link" href="https://anandvip.github.io/neighbourhood/" target="_blank" rel="noopener noreferrer">
+          <span>anandvip.github.io/neighbourhood/</span>
+          <span aria-hidden="true">&#8599;</span>
+        </a>
+        <span class="ext-meta">(Opens in new window)</span>
+      </div>
+      <div class="ext-link-wrap" data-lang="hi">
+        <a class="ext-link" href="https://anandvip.github.io/neighbourhood/" target="_blank" rel="noopener noreferrer">
+          <span>anandvip.github.io/neighbourhood/</span>
+          <span aria-hidden="true">&#8599;</span>
+        </a>
+        <span class="ext-meta">(नई विंडो में खुलता है)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Card 3: Part III — General Statutory Reference -->
+  <section class="card">
+    <h2>
+      <span data-lang="en">Part III — General Statutory Reference: Police Social Intervention Framework</span>
+      <span data-lang="hi">भाग III — सामान्य वैधानिक संदर्भ: पुलिस का सामाजिक हस्तक्षेप ढाँचा</span>
+    </h2>
+
+    <p data-lang="en">In neighborhood disputes involving ongoing construction or renovation, station-level police intervention typically prioritizes immediate de-escalation and prevention of a breach of peace. Alongside that preventive role, Indian criminal procedure—under the Bharatiya Nyaya Sanhita (BNS), the Bharatiya Nagarik Suraksha Sanhita (BNSS), and the Haryana Police Act, 2007—outlines general statutory provisions relating to debris containment and property safety (documented here strictly for informational reference).</p>
+    <p data-lang="hi">चल रहे निर्माण या नवीनीकरण से जुड़े पड़ोस के विवादों में थाना स्तर पर पुलिस हस्तक्षेप सामान्यतः तात्कालिक तनाव कम करने और शांति भंग रोकने को प्राथमिकता देता है। उस निवारक भूमिका के साथ-साथ भारतीय दांडिक प्रक्रिया—भारतीय न्याय संहिता (BNS), भारतीय नागरिक सुरक्षा संहिता (BNSS) तथा हरियाणा पुलिस अधिनियम, 2007 के अंतर्गत—मलबे के नियंत्रण और संपत्ति की सुरक्षा से संबंधित सामान्य वैधानिक प्रावधानों की रूपरेखा प्रदान करती है (जो यहाँ केवल सूचनात्मक संदर्भ के लिए दर्ज किए गए हैं)।</p>
+
+    <h3>
+      <span data-lang="en">Statutory Clauses Addressing the Core Issue</span>
+      <span data-lang="hi">मुख्य कारण को संबोधित करने वाले वैधानिक प्रावधान</span>
+    </h3>
+
+    <!-- English Statutory Table -->
+    <div class="table-wrap" data-lang="en">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 22%;">Provision</th>
+            <th style="width: 26%;">Legal Scope</th>
+            <th style="width: 26%;">Lawful Police Role &amp; Procedure</th>
+            <th style="width: 26%;">Application to the Core Issue</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <span class="clause-title">BNS Section 125</span>
+              <span class="clause-sub">(formerly IPC Section 336)</span>
+            </td>
+            <td>Act endangering life or personal safety of others: Covers rash or negligent acts that endanger human life or personal safety, even where no actual injury occurs.</td>
+            <td>Cognizable and bailable. Police have direct lawful authority to intervene preventively, issue a safety warning, or register a report without prior Magisterial order.</td>
+            <td>Applies directly to objects falling during rooftop work (such as a bottle during solar installation) or sharp debris (nails, broken glass) reaching an occupied adjoining rooftop.</td>
+          </tr>
+          <tr>
+            <td>
+              <span class="clause-title">BNS Section 290</span>
+              <span class="clause-sub">(formerly IPC Section 288)</span>
+            </td>
+            <td>Negligent conduct in pulling down, repairing, or constructing buildings: Covers omitting sufficient safety order or containment measures during repair or construction to guard against probable danger from falling material.</td>
+            <td>Non-cognizable and bailable. Police do not investigate without a Magistrate's order, but lawfully record the information in the Daily Diary Register (DDR) under BNSS Section 174.</td>
+            <td>Directly reflects the core operational issue of maintaining adequate debris-containment safeguards during renovation and solar-installation work.</td>
+          </tr>
+          <tr>
+            <td>
+              <span class="clause-title">BNSS Section 152</span>
+              <span class="clause-sub">(formerly CrPC Section 133)</span>
+            </td>
+            <td>Conditional order for removal of nuisance: Empowers a District Magistrate or Sub-Divisional Magistrate (SDM) to issue a conditional order requiring safe containment or removal of a hazardous construction or repair condition.</td>
+            <td>Report-and-refer duty. Police may submit a factual report to the SDM requesting an administrative order to enforce safe containment measures.</td>
+            <td>Provides the formal legal channel for addressing recurring construction or renovation hazards without requiring police to act as civil adjudicators.</td>
+          </tr>
+          <tr>
+            <td>
+              <span class="clause-title">BNSS Section 126</span>
+              <span class="clause-sub">(formerly CrPC Section 107)</span>
+            </td>
+            <td>Security for keeping the peace: Empowers an Executive Magistrate to require a bond from any person likely to commit a breach of peace or perform any wrongful act that may occasion one.</td>
+            <td>Preventive reporting (Kalandara). Police place the full factual sequence before the Executive Magistrate, encompassing both the triggering condition and any resulting reaction.</td>
+            <td>Ensures that if preventive proceedings are ever initiated, the precipitating hazard (uncontained debris) is evaluated in context alongside any verbal escalation.</td>
+          </tr>
+          <tr>
+            <td>
+              <span class="clause-title">BNSS Section 174</span>
+              <span class="clause-sub">(formerly CrPC Section 155)</span>
+            </td>
+            <td>Information as to non-cognizable cases: Governs how station officers process reports of non-cognizable grievances.</td>
+            <td>Mandatory recording. Police enter the substance of the written information into the station Daily Diary Register (DDR) and refer the party to the Magistrate where appropriate.</td>
+            <td>Corresponds to placing a neutral written sequence and mutual containment proposal on record so a verifiable factual baseline exists.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Hindi Statutory Table -->
+    <div class="table-wrap" data-lang="hi">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 22%;">प्रावधान</th>
+            <th style="width: 26%;">विधिक दायरा</th>
+            <th style="width: 26%;">पुलिस की विधिक भूमिका एवं प्रक्रिया</th>
+            <th style="width: 26%;">मुख्य कारण पर अनुप्रयोग</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <span class="clause-title">भारतीय न्याय संहिता (BNS) धारा 125</span>
+              <span class="clause-sub">(पूर्व में IPC धारा 336)</span>
+            </td>
+            <td>दूसरों के जीवन या व्यक्तिगत सुरक्षा को संकट में डालने वाला कार्य: ऐसे उतावले या लापरवाहीपूर्ण कार्य को समाहित करता है जिससे मानव जीवन या व्यक्तिगत सुरक्षा को खतरा हो, भले ही कोई वास्तविक चोट न लगी हो।</td>
+            <td>संज्ञेय एवं जमानती। पुलिस को पूर्व मजिस्ट्रेट आदेश के बिना निवारक हस्तक्षेप करने, सुरक्षा चेतावनी देने या रिपोर्ट दर्ज करने का सीधा विधिक अधिकार है।</td>
+            <td>छत के कार्य के दौरान गिरने वाली वस्तुओं (जैसे सोलर स्थापना के समय बोतल का गिरना) या नुकीले मलबे (कीलें, टूटा काँच) के उपयोग में आने वाली सटी हुई छत तक पहुँचने पर सीधे लागू होता है।</td>
+          </tr>
+          <tr>
+            <td>
+              <span class="clause-title">भारतीय न्याय संहिता (BNS) धारा 290</span>
+              <span class="clause-sub">(पूर्व में IPC धारा 288)</span>
+            </td>
+            <td>भवन गिराने, मरम्मत करने या निर्माण करने में लापरवाहीपूर्ण आचरण: मरम्मत या निर्माण के दौरान गिरने वाली सामग्री से संभावित खतरे से बचाव हेतु पर्याप्त सुरक्षा व्यवस्था या नियंत्रण उपाय न करने को समाहित करता है।</td>
+            <td>असंज्ञेय एवं जमानती। पुलिस मजिस्ट्रेट के आदेश के बिना अन्वेषण नहीं करती, किंतु BNSS धारा 174 के अंतर्गत सूचना को दैनिक डायरी रजिस्टर (DDR) में विधिवत दर्ज करती है।</td>
+            <td>नवीनीकरण और सोलर-स्थापना कार्य के दौरान पर्याप्त मलबा-नियंत्रण सुरक्षा उपाय बनाए रखने के मुख्य व्यावहारिक विषय को सीधे दर्शाता है।</td>
+          </tr>
+          <tr>
+            <td>
+              <span class="clause-title">भारतीय नागरिक सुरक्षा संहिता (BNSS) धारा 152</span>
+              <span class="clause-sub">(पूर्व में CrPC धारा 133)</span>
+            </td>
+            <td>उपद्रव (न्यूसेंस) हटाने हेतु सशर्त आदेश: जिला मजिस्ट्रेट या उप-मंडल मजिस्ट्रेट (SDM) को किसी जोखिमपूर्ण निर्माण या मरम्मत स्थिति के सुरक्षित नियंत्रण या हटाने हेतु सशर्त आदेश जारी करने का अधिकार देता है।</td>
+            <td>प्रतिवेदन एवं संदर्भ दायित्व। पुलिस सुरक्षित नियंत्रण उपाय लागू कराने हेतु प्रशासनिक आदेश के लिए SDM को तथ्यात्मक रिपोर्ट प्रेषित कर सकती है।</td>
+            <td>पुलिस को दीवानी निर्णायक बने बिना, बार-बार होने वाले निर्माण या नवीनीकरण जोखिमों के समाधान का औपचारिक विधिक मार्ग प्रदान करता है।</td>
+          </tr>
+          <tr>
+            <td>
+              <span class="clause-title">भारतीय नागरिक सुरक्षा संहिता (BNSS) धारा 126</span>
+              <span class="clause-sub">(पूर्व में CrPC धारा 107)</span>
+            </td>
+            <td>शांति बनाए रखने हेतु प्रतिभूति: कार्यपालक मजिस्ट्रेट को ऐसे किसी भी व्यक्ति से बंधपत्र (बॉन्ड) लेने का अधिकार देता है जिससे शांति भंग होने या ऐसा कोई अनुचित कार्य करने की संभावना हो जिससे शांति भंग हो सकती है।</td>
+            <td>निवारक प्रतिवेदन (कलंदरा)। पुलिस कार्यपालक मजिस्ट्रेट के समक्ष संपूर्ण तथ्यात्मक घटनाक्रम प्रस्तुत करती है, जिसमें उत्प्रेरक स्थिति और उसके परिणामस्वरूप हुई प्रतिक्रिया दोनों शामिल होते हैं।</td>
+            <td>यह सुनिश्चित करता है कि यदि कभी निवारक कार्यवाही प्रारंभ हो, तो मूल जोखिम (अनियंत्रित मलबा) का मूल्यांकन किसी भी मौखिक तनाव के साथ पूर्ण संदर्भ में किया जाए।</td>
+          </tr>
+          <tr>
+            <td>
+              <span class="clause-title">भारतीय नागरिक सुरक्षा संहिता (BNSS) धारा 174</span>
+              <span class="clause-sub">(पूर्व में CrPC धारा 155)</span>
+            </td>
+            <td>असंज्ञेय मामलों के संबंध में सूचना: यह निर्धारित करती है कि थाना अधिकारी असंज्ञेय शिकायतों की रिपोर्ट पर किस प्रकार कार्यवाही करेंगे।</td>
+            <td>अनिवार्य अभिलेखन। पुलिस लिखित सूचना का सार थाने के दैनिक डायरी रजिस्टर (DDR) में दर्ज करती है और उपयुक्त होने पर पक्ष को मजिस्ट्रेट के पास संदर्भित करती है।</td>
+            <td>तटस्थ लिखित घटनाक्रम और आपसी नियंत्रण प्रस्ताव को अभिलेख पर रखने के अनुरूप है, जिससे एक सत्यापनयोग्य तथ्यात्मक आधार उपलब्ध रहे।</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>
+      <span data-lang="en">Lawful Responsibility of Police in Social and Neighborhood Matters</span>
+      <span data-lang="hi">सामाजिक एवं पड़ोस के मामलों में पुलिस का विधिक उत्तरदायित्व</span>
+    </h3>
+
+    <ul class="clean-list" data-lang="en">
+      <li><strong>Preventive Mandate Over Civil Adjudication (Haryana Police Act, 2007, Section 47):</strong> The statutory duty of the Haryana Police is to prevent and detect crime, protect life and property, and maintain public order. Police are not civil courts and do not adjudicate private property boundaries or renovation contracts; their lawful role in social disputes is preventive—stopping active safety hazards and de-escalating conflict before it crosses into physical harm or criminal intimidation.</li>
+      <li><strong>Community Policing and De-Escalation:</strong> Within administrative and community-policing norms, an officer on duty may lawfully resolve a verbal, non-violent neighborhood episode through counseling, de-escalation, and releasing all parties with clear behavioral and evidentiary guidance—such as Sub-Inspector Ankit's instruction on 19 December 2026 to return with video evidence if any further incident occurs.</li>
+      <li><strong>Objective Documentation and Evidentiary Clarity:</strong> Maintaining neutral written records (via the Daily Diary Register under BNSS Section 174) and relying on verifiable visual evidence aligns with lawful procedure. It keeps any future review anchored to objective facts—specifically whether debris containment is being maintained—rather than competing verbal accounts.</li>
+    </ul>
+
+    <ul class="clean-list" data-lang="hi">
+      <li><strong>दीवानी निर्णय के स्थान पर निवारक अधिदेश (हरियाणा पुलिस अधिनियम, 2007 की धारा 47):</strong> हरियाणा पुलिस का वैधानिक कर्तव्य अपराध की रोकथाम और पता लगाना, जीवन एवं संपत्ति की रक्षा करना तथा लोक व्यवस्था बनाए रखना है। पुलिस दीवानी न्यायालय नहीं है और निजी संपत्ति की सीमाओं या नवीनीकरण अनुबंधों का निर्णय नहीं करती; सामाजिक विवादों में उसकी विधिक भूमिका निवारक है—सक्रिय सुरक्षा जोखिमों को रोकना और विवाद को शारीरिक क्षति या आपराधिक धमकी की सीमा तक पहुँचने से पहले शांत करना।</li>
+      <li><strong>सामुदायिक पुलिसिंग एवं तनाव-शमन:</strong> प्रशासनिक और सामुदायिक पुलिसिंग मानदंडों के अंतर्गत, ड्यूटी पर तैनात अधिकारी किसी मौखिक, अहिंसक पड़ोस प्रसंग का समाधान परामर्श, तनाव कम करने तथा स्पष्ट व्यवहारिक व साक्ष्य संबंधी मार्गदर्शन के साथ सभी पक्षों को जाने देकर विधिवत कर सकता है—जैसा कि 19 दिसंबर 2026 को उप-निरीक्षक अंकित द्वारा भविष्य में कोई घटना होने पर वीडियो साक्ष्य के साथ आने का निर्देश दिया गया।</li>
+      <li><strong>वस्तुनिष्ठ अभिलेखन एवं साक्ष्य स्पष्टता:</strong> तटस्थ लिखित अभिलेख बनाए रखना (BNSS धारा 174 के अंतर्गत दैनिक डायरी रजिस्टर के माध्यम से) और सत्यापनयोग्य दृश्य साक्ष्य पर निर्भर रहना विधिक प्रक्रिया के अनुरूप है। यह किसी भी भावी समीक्षा को परस्पर विरोधी मौखिक विवरणों के बजाय वस्तुनिष्ठ तथ्यों—विशेष रूप से मलबे के नियंत्रण के पालन—पर केंद्रित रखता है।</li>
+    </ul>
+  </section>
+
+  <!-- Card 4: Part IV — Continuity and Social Hygiene -->
+  <section class="card">
+    <h2>
+      <span data-lang="en">Part IV — Continuity and Social Hygiene</span>
+      <span data-lang="hi">भाग IV — निरंतरता एवं सामाजिक सौहार्द</span>
+    </h2>
+
+    <p data-lang="en">Together, the written sequence submitted on 19 December 2026, Sub-Inspector Ankit's de-escalation resolution instructing all parties to rely on video evidence for any future concern, and the amicable settlement offering from Vipul Anand (resident of 751/7) reflect a shared focus on maintaining social hygiene and peaceful coexistence between adjoining properties. Keeping attention on safe containment and clearing of renovation and solar-installation debris supports neighbourly harmony. This record is maintained solely for personal reference and does not suggest, advise, or advocate any lawful or legal action regarding the incident.</p>
+
+    <p data-lang="hi">19 दिसंबर 2026 को प्रस्तुत लिखित घटनाक्रम, भविष्य की किसी भी चिंता के लिए वीडियो साक्ष्य पर निर्भर रहने का निर्देश देते हुए उप-निरीक्षक अंकित द्वारा किया गया तनाव-शमन समाधान, तथा 751/7 के निवासी विपुल आनंद की ओर से प्रस्तुत सौहार्दपूर्ण समझौता प्रस्ताव—ये सभी सटी हुई संपत्तियों के बीच सामाजिक सौहार्द और शांतिपूर्ण सह-अस्तित्व बनाए रखने के साझा उद्देश्य को दर्शाते हैं। नवीनीकरण और सोलर-स्थापना के मलबे के सुरक्षित नियंत्रण एवं निस्तारण पर ध्यान बनाए रखना पड़ोसी सद्भाव को सुदृढ़ करता है। यह अभिलेख केवल व्यक्तिगत संदर्भ के लिए रखा गया है और इस घटना के संबंध में किसी भी कानूनी या विधिक कार्रवाई का सुझाव, परामर्श या समर्थन नहीं करता है।</p>
+  </section>
+
+  <!-- Print / Save as PDF Action Bar -->
+  <div class="print-actions">
+    <button type="button" class="print-btn" id="btn-print" aria-label="Print or Save as PDF">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <polyline points="6 9 6 2 18 2 18 9"></polyline>
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+        <rect x="6" y="14" width="12" height="8"></rect>
+      </svg>
+      <span data-lang="en">Print / Save as PDF</span>
+      <span data-lang="hi">प्रिंट / PDF सहेजें</span>
+    </button>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="eco"><a href="https://vipulanand.in" target="_blank" rel="noopener noreferrer">vipulanand.in</a></div>
+    <p data-lang="en"><strong>Disclaimer:</strong> Personal reference only. This document is a neutral factual record compiled on 21 December 2026 for personal reference and does not suggest, initiate, or recommend any lawful or legal action regarding the incident captured herein.</p>
+    <p data-lang="hi"><strong>अस्वीकरण:</strong> केवल व्यक्तिगत संदर्भ के लिए। यह दस्तावेज़ 21 दिसंबर 2026 को व्यक्तिगत संदर्भ के लिए संकलित एक तटस्थ तथ्यात्मक अभिलेख है और इसमें दर्ज घटना के संबंध में किसी भी कानूनी या विधिक कार्रवाई का सुझाव, पहल या अनुशंसा नहीं करता है।</p>
+  </footer>
+</main>
+
+<!-- Lightbox Modal for Enlarged Image Viewing -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged photograph view" aria-hidden="true">
+  <div class="lightbox-dialog">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image preview">&times;</button>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="">
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    const STORAGE_KEY = 'rooftop_seq_lang';
+    const TITLES = {
+      en: 'Rooftop Sequence — 18–19 December 2026: Incident Record, Resolution & Lawful Reference',
+      hi: 'छत घटनाक्रम — 18–19 दिसंबर 2026: घटना अभिलेख, समाधान एवं विधिक संदर्भ'
+    };
+
+    const htmlEl = document.documentElement;
+    const buttons = document.querySelectorAll('.lang-btn[data-set-lang]');
+
+    /**
+     * Applies the chosen language ('en' or 'hi') to the document,
+     * updates ARIA states, document title, and persists to localStorage.
+     */
+    function setLanguage(lang) {
+      const validLang = lang === 'hi' ? 'hi' : 'en';
+      htmlEl.setAttribute('lang', validLang);
+      htmlEl.setAttribute('data-active-lang', validLang);
+      document.title = TITLES[validLang];
+
+      buttons.forEach(function (btn) {
+        const isActive = btn.getAttribute('data-set-lang') === validLang;
+        btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      });
+
+      try {
+        window.localStorage.setItem(STORAGE_KEY, validLang);
+      } catch (err) {
+        // Ignore storage errors in restricted or private browsing contexts
+      }
+    }
+
+    // Attach click listeners to segmented toggle buttons
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        setLanguage(btn.getAttribute('data-set-lang'));
+      });
+    });
+
+    // Attach click listener to Print / Save as PDF button
+    const printBtn = document.getElementById('btn-print');
+    if (printBtn) {
+      printBtn.addEventListener('click', function () {
+        window.print();
+      });
+    }
+
+    // Lightbox modal for photographic reference images
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxClose = document.getElementById('lightbox-close');
+    let activeLightboxTrigger = null;
+
+    function openLightbox(imgEl) {
+      if (!lightbox || !lightboxImg || !lightboxCaption) return;
+      const activeLang = htmlEl.getAttribute('data-active-lang') === 'hi' ? 'hi' : 'en';
+      const caption = activeLang === 'hi'
+        ? imgEl.getAttribute('data-caption-hi')
+        : imgEl.getAttribute('data-caption-en');
+
+      lightboxImg.src = imgEl.currentSrc || imgEl.src;
+      lightboxImg.alt = imgEl.alt || '';
+      lightboxCaption.textContent = caption || '';
+      lightbox.classList.add('is-open');
+      lightbox.setAttribute('aria-hidden', 'false');
+      activeLightboxTrigger = imgEl;
+      if (lightboxClose) lightboxClose.focus();
+    }
+
+    function closeLightbox() {
+      if (!lightbox) return;
+      lightbox.classList.remove('is-open');
+      lightbox.setAttribute('aria-hidden', 'true');
+      if (activeLightboxTrigger) {
+        activeLightboxTrigger.focus();
+        activeLightboxTrigger = null;
+      }
+    }
+
+    document.querySelectorAll('[data-lightbox-img]').forEach(function (img) {
+      img.setAttribute('tabindex', '0');
+      img.addEventListener('click', function () {
+        openLightbox(img);
+      });
+      img.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openLightbox(img);
+        }
+      });
+    });
+
+    if (lightboxClose) {
+      lightboxClose.addEventListener('click', closeLightbox);
+    }
+
+    if (lightbox) {
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) {
+          closeLightbox();
+        }
+      });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && lightbox && lightbox.classList.contains('is-open')) {
+        closeLightbox();
+      }
+    });
+
+    // Restore previously saved language preference if available
+    try {
+      const saved = window.localStorage.getItem(STORAGE_KEY);
+      if (saved === 'hi' || saved === 'en') {
+        setLanguage(saved);
+      }
+    } catch (err) {
+      // Default to English if localStorage is unavailable
+    }
+  })();
+</script>
+</body>
+</html>
